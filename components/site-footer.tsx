@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { footerOffices } from "@/lib/site-data";
 
 export function SiteFooter() {
@@ -41,9 +42,9 @@ export function SiteFooter() {
         <div className="footer-bottom">
           <span>&copy; 2026 Bin Ghannam Accountancy, Tax and Audit. All rights reserved</span>
           <div className="footer-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Cookie Policy</a>
-            <a href="#">Terms of Engagement</a>
+            <Link href="/privacy">Privacy Policy</Link>
+            <Link href="/cookie-policy">Cookie Policy</Link>
+            <Link href="/terms">Terms of Engagement</Link>
           </div>
         </div>
       </div>

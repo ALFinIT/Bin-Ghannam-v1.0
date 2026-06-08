@@ -2679,3 +2679,301 @@ body.menu-open {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Career page — centered call to action under the standard section */
+.section-cta {
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
+}
+
+/* Insights page — two-column topic-seed grid with the number badge inline */
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.insight-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.insight-card .number {
+  margin-bottom: 0;
+  flex: 0 0 auto;
+}
+
+.insight-card p {
+  margin: 0;
+}
+
+@media (max-width: 720px) {
+  .insights-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Jurisdiction page — ADGM filing calendar table */
+.filing-calendar {
+  margin-top: 28px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.filing-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: center;
+  padding: 22px 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.filing-row:last-child {
+  border-bottom: 0;
+}
+
+.filing-row span:first-child {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.filing-row span:last-child {
+  text-align: right;
+  color: var(--muted);
+}
+
+.filing-head {
+  background: var(--surface);
+}
+
+.filing-head span {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.filing-head span:first-child {
+  color: var(--muted);
+}
+
+@media (max-width: 720px) {
+  .filing-row {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .filing-row span:last-child {
+    text-align: left;
+  }
+}
+
+/* Contact page — "Tell us about your situation" form panel */
+.tell-panel {
+  text-align: center;
+}
+
+.tell-panel > p {
+  margin: 0 auto 8px;
+  max-width: 620px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.tell-form {
+  margin-top: 36px;
+  text-align: left;
+  display: grid;
+  gap: 22px;
+  width: min(900px, 100%);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tell-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.tell-row > label,
+.tell-row .tell-label {
+  text-align: right;
+  padding-top: 14px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.tell-form input,
+.tell-form select,
+.tell-form textarea {
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  font: inherit;
+  background: var(--mist);
+  color: var(--ink);
+}
+
+.tell-form textarea {
+  resize: vertical;
+}
+
+.tell-phone {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+}
+
+.tell-radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  padding-top: 12px;
+}
+
+.tell-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+}
+
+.tell-radio input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--gold);
+}
+
+.tell-consent {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.tell-consent input {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--gold);
+  flex: 0 0 auto;
+}
+
+.tell-submit {
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.tell-status {
+  text-align: center;
+  color: #fff;
+}
+
+.tell-footnote {
+  text-align: center;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.62);
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+
+/* Contact page — "Where to find us" */
+.find-us-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.find-us-title {
+  text-align: left !important;
+  margin: 0 !important;
+}
+
+.office-block h3 {
+  margin: 6px 0 14px;
+}
+
+.office-block p {
+  margin: 0 0 8px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.office-block a {
+  color: var(--copper);
+}
+
+.office-hours {
+  font-size: 14px;
+}
+
+/* Contact page — "Speak to a partner directly" */
+.partners-direct {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.partner-direct h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.partner-direct-role {
+  color: var(--gold);
+  font-style: italic;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.partner-direct a {
+  display: block;
+  color: var(--ink);
+  margin-top: 4px;
+}
+
+@media (max-width: 900px) {
+  .tell-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .tell-row > label,
+  .tell-row .tell-label {
+    text-align: left;
+    padding-top: 0;
+  }
+  .find-us-grid {
+    grid-template-columns: 1fr;
+  }
+  .partners-direct {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* About page — initials avatar standing in for partner photos */
+.partner-avatar {
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, var(--navy), var(--nav-bg)) !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+.partner-avatar span {
+  font-size: clamp(48px, 6vw, 88px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.92);
+  text-transform: uppercase;
+}
