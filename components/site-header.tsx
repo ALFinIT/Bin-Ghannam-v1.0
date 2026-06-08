@@ -8,24 +8,24 @@ import { useEffect, useState } from "react";
 
 const homeNavItems = [
   { href: "/", label: "Home" },
-  { href: "/jurisdiction", label: "Industries" },
+  { href: "/industries", label: "Industries" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
-  { href: "/jurisdiction", label: "Industry" },
+  { href: "/jurisdiction", label: "Jurisdiction" },
   { href: "/insights", label: "Insights" },
   { href: "/career", label: "Career" },
-  { href: "#consultation", label: "Contact Us" }
+  { href: "/contact", label: "Contact Us" }
 ];
 
 const innerNavItems = [
   { href: "/", label: "Home" },
-  { href: "/jurisdiction", label: "Industries" },
+  { href: "/industries", label: "Industries" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
-  { href: "/jurisdiction", label: "Industry" },
+  { href: "/jurisdiction", label: "Jurisdiction" },
   { href: "/insights", label: "Insights" },
   { href: "/career", label: "Career" },
-  { href: "/#consultation", label: "Contact Us" }
+  { href: "/contact", label: "Contact Us" }
 ];
 
 function Logo() {
@@ -50,7 +50,7 @@ export function SiteHeader() {
   const isHome = pathname === "/";
   const usesInnerNav = pathname === "/about" || pathname.startsWith("/services");
   const navItems = isHome ? homeNavItems : usesInnerNav ? innerNavItems : innerNavItems;
-  const consultationHref = isHome ? "#consultation" : "/#consultation";
+  const consultationHref = "/contact";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 12);

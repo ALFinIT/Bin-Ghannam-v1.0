@@ -1,7 +1,17 @@
-import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+
+const topicSeeds = [
+  "Qualifying Free Zone Person status: what it actually requires, and where most entities fail the test.",
+  "VAT refunds outstanding since 2018: how to reopen, restructure, and recover.",
+  "Transfer pricing for UAE family offices: when intra-group flows become a Corporate Tax exposure.",
+  "AML programmes for real-estate brokerages: the documentation regulators actually inspect.",
+  "Inventory audit for multi-site groups: protocols that survive a parent-company review.",
+  "RERA escrow audits: a property-developer's calendar.",
+  "Choosing your approved auditor by free zone: a practical reference for ADGM, DIFC, DMCC, and JAFZA.",
+  "The UAE audit calendar — the dates a CFO should mark in January.",
+];
 
 export default function InsightsPage() {
   return (
@@ -10,27 +20,26 @@ export default function InsightsPage() {
       <section className="hero compact">
         <div className="container">
           <Reveal>
-            <div className="eyebrow">Insights</div>
-            <h1>Regulatory notes for UAE entities.</h1>
+            <div className="eyebrow">Eight standing articles in the Insights section</div>
+            <h1>Insights · Topic Seeds</h1>
             <p>
-              Use this section for future articles on audit deadlines, UAE Corporate Tax, VAT,
-              AML inspections, and free-zone compliance.
+              Each is a real question we know prospects ask, written in the calibrated voice — not
+              listicles or SEO bait. Each topic targets one specific search term and is designed to
+              convert organic traffic into consultation requests.
             </p>
           </Reveal>
         </div>
       </section>
       <section className="section">
-        <div className="narrow proof-grid">
-          {["Corporate Tax readiness", "VAT refund reconsideration", "AML inspection preparation"].map(
-            (title) => (
-              <Reveal className="muted-card" key={title}>
-                <div className="eyebrow">Coming soon</div>
-                <h3>{title}</h3>
-                <p>Article content can be connected to Supabase later through a posts table.</p>
-                <Link className="button" href="/services/audit-assurance">Discuss this topic</Link>
+        <div className="narrow">
+          <div className="insights-grid">
+            {topicSeeds.map((topic, index) => (
+              <Reveal className="muted-card insight-card" delay={index * 0.04} key={topic}>
+                <div className="number">{String(index + 1).padStart(2, "0")}</div>
+                <p>{topic}</p>
               </Reveal>
-            )
-          )}
+            ))}
+          </div>
         </div>
       </section>
       <SiteFooter />
