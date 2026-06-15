@@ -274,7 +274,7 @@ export default function HomePage() {
       <section className="hero home-hero">
         <div className="container hero-grid">
           <Reveal className="hero-copy">
-            <div className="eyebrow">Chartered Accountants & Auditors - ADGM - DIFC - DMCC - Mainland UAE</div>
+            <div className="eyebrow">Chartered Accountants & Auditors · ADGM · DIFC · DMCC · Mainland UAE</div>
             <h1>
               ADGM Approved Service Provider.
               <br />
@@ -286,17 +286,6 @@ export default function HomePage() {
               family offices, holding companies, SMEs, and international businesses across all
               industries and jurisdictions in the UAE.
             </p>
-            <div className="hero-actions hero-actions-hero">
-              <a className="button" href="#consultation">
-                Speak with a partner <ArrowRight width={16} height={16} />
-              </a>
-              <a className="button secondary" href="#consultation">
-                Speak directly to a partner
-              </a>
-              <Link className="outline-cta" href="/services/audit-assurance">
-                Our services
-              </Link>
-            </div>
           </Reveal>
 
           <Reveal className="hero-visual" delay={0.08}>

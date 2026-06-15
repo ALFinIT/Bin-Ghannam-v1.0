@@ -34,15 +34,49 @@ export default function AboutPage() {
       <section className="hero compact">
         <div className="container">
           <Reveal>
-            <div className="eyebrow">Chartered Accountants & Auditors - Dubai - ADGM - DIFC</div>
-            <h1>The practice is partner-led by design.</h1>
+            <div className="eyebrow">Chartered accountants & auditors · DIFC/FSRA and Dubai Malls approved auditor</div>
+            <h1>A chartered audit, tax and accountancy practice — built deliberately for the UAE's most considered businesses.</h1>
             <p>
-              Every engagement is led by one of four partners below. The senior who attends your
-              first conversation is the senior accountable for delivery.
+              Bin Ghannam Accountancy, Tax and Audit was founded in Dubai in 2015 by Abdullah Bin
+              Ghannam. The practice has grown to four offices, two UAE offices — one inside the Abu
+              Dhabi Global Market, one on Sheikh Zayed Road — and supporting offices in the United
+              Kingdom and Malaysia.
             </p>
             <a className="button" href="#consultation">
               Request a confidential consultation <ArrowRight width={16} height={16} />
             </a>
+          </Reveal>
+        </div>
+      </section>
+
+      <div className="jurisdiction-strip">
+        <div><strong>ADGM</strong>Approved Service Provider</div>
+        <div><strong>ADGM</strong>Approved Auditor & Liquidator</div>
+        <div><strong>DIFC</strong>Approved Auditor & Liquidator</div>
+        <div><strong>UAE</strong>Ministry of Economy Authorised</div>
+        <div><strong>EMAAR</strong>Malls Appointed Auditor</div>
+      </div>
+
+      <section className="section">
+        <div className="narrow story-grid">
+          <Reveal className="section-copy">
+            <h2>The story</h2>
+            <p>
+              In 2015, Abdullah Bin Ghannam left more than a decade of senior financial leadership
+              inside large-scale UAE government and semi-government organisations to found the
+              practice. The intention was simple and specific: to build a chartered audit and
+              advisory firm that would serve UAE family offices, sovereign-affiliated entities,
+              holding companies, and ambitious owner-led businesses with the technical rigour of
+              a major firm and the calibrated, partner-led service model of a private practice.
+            </p>
+            <p>
+              What has not changed is eleven years into the model. Every engagement is
+              partner-led. Every scope is fixed in writing before work begins. Every audit file is
+              partner-reviewed and senior-signed.
+            </p>
+          </Reveal>
+          <Reveal className="image-placeholder about-image" delay={0.08}>
+            Dubai
           </Reveal>
         </div>
       </section>

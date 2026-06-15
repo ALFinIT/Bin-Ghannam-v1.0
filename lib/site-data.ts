@@ -1,11 +1,3 @@
-export const navItems = [
-  { href: "/", label: "Home" },
-  { href: "/jurisdiction", label: "Jurisdiction" },
-  { href: "/services", label: "Services" },
-  { href: "/about", label: "About" },
-  { href: "/insights", label: "Insights" }
-];
-
 export const footerOffices = {
   abuDhabi: {
     title: "Abu Dhabi · Abu Dhabi Global Market",
@@ -54,19 +46,19 @@ export const servicePages: ServicePage[] = [
     cta: "Speak to an audit partner",
     detailTitle: "Why ADGM-, DIFC- and free-zone-registered entities choose us.",
     detail: [
-      "An auditor is not interchangeable. The ADGM Registration Authority, the DIFC, the UAE Ministry of Economy, and the major free zones each maintain their own approved-auditor lists, with their own indemnity, technical, and quality-system requirements.",
-      "Behind the credentials, the methodology is what audit committees actually evaluate. We work to International Standards on Auditing, with IFRS-aligned working papers and partner sign-off at every level."
+      "An auditor is not interchangeable. The ADGM Registration Authority, the DIFC, the UAE Ministry of Economy, and the major free zones each maintain their own approved-auditor lists, with their own indemnity, technical, and quality-system requirements. We hold approved-auditor status with all of them.",
+      "Behind the credentials, the methodology is what audit committees actually evaluate. We work to International Standards on Auditing, with IFRS-aligned working papers and partner sign-off at every level. The same standard applies to a single-entity holding company as to a sovereign-affiliated group consolidation."
     ],
     deliverables: [
       {
         label: "Statutory audit",
         title: "Statutory audit and assurance",
-        body: "Annual statutory audits filed to the relevant regulator within the prescribed deadline. Group consolidations across mixed ADGM / DIFC / Mainland / free-zone / international entities."
+        body: "Annual statutory audits filed to the relevant regulator within the prescribed deadline. Group consolidations across mixed ADGM / DIFC / Mainland / free-zone / international entities. IFRS-aligned. Partner-led."
       },
       {
         label: "Group consolidations",
         title: "Group consolidations",
-        body: "Multi-entity consolidations under IFRS, with translation between subsidiary GAAPs where parent reporting requires it."
+        body: "Multi-entity consolidations under IFRS, with translation between subsidiary GAAPs where parent reporting requires it. Engagement experience across SAP, Oracle, Sage, and bespoke ERP environments."
       },
       {
         label: "Inventory audit",
@@ -96,7 +88,7 @@ export const servicePages: ServicePage[] = [
       },
       {
         q: "Q2. Will the same partner lead my engagement every year?",
-        a: "Yes, until a regulator-mandated rotation period requires otherwise. For most engagements, that is a multi-year continuous partner relationship."
+        a: "Yes, until the regulator-mandated rotation period requires otherwise. For most engagements, that is a multi-year continuous partner relationship."
       },
       {
         q: "Q3. Do you accept inbound audit work from UK or Malaysian parents?",
@@ -107,14 +99,15 @@ export const servicePages: ServicePage[] = [
   {
     slug: "corporate-tax",
     eyebrow: "UAE Corporate Tax · Registration · Returns · QFZP · Transfer Pricing",
-    title: "UAE Corporate Tax — registered, filed, and Qualifying Free Zone Person assessed by senior partners.",
+    title:
+      "UAE Corporate Tax — registered, filed, and Qualifying Free Zone Person assessed by senior partners.",
     intro:
-      "The UAE Corporate Tax regime has changed the tax position of every UAE entity. We provide the full Corporate Tax service: registration, return filing, QFZP assessment, transfer pricing documentation, voluntary disclosure, and dispute resolution.",
+      "The UAE Corporate Tax regime, effective from 1 June 2023, has changed the tax position of every UAE entity. We provide the full Corporate Tax service: registration, return filing, QFZP assessment, transfer pricing documentation, voluntary disclosure, and dispute resolution.",
     cta: "Speak to a tax partner",
     detailTitle: "Why this is more than registration and filing.",
     detail: [
-      "For some entities, registration and return filing is enough. For family offices, holding companies, and free-zone entities, the Qualifying Free Zone Person regime changes the work.",
-      "Transfer pricing for intra-group flows is now an enforceable obligation, not a documentation formality. Each of these elements is partner-led work."
+      "Many entities have approached UAE Corporate Tax as an administrative compliance exercise: register with the FTA, file the return, pay the 9 percent. For family offices, holding companies, and free-zone entities, that is materially under-scoping the work.",
+      "Transfer pricing for intra-group flows is now an enforceable obligation, not a documentation formality. The voluntary disclosure regime offers a structured way to remediate historical positions before they become enforcement."
     ],
     deliverables: [
       {
@@ -125,7 +118,7 @@ export const servicePages: ServicePage[] = [
       {
         label: "QFZP",
         title: "Qualifying Free Zone Person assessment.",
-        body: "A formal four-test assessment of whether your free-zone entity qualifies for the 0 percent rate on qualifying income."
+        body: "A formal four-test assessment of whether your free-zone entity qualifies for the 0 percent rate on qualifying income, including substance, qualifying income, de-minimis, and transfer-pricing tests."
       },
       {
         label: "Returns",
@@ -146,7 +139,7 @@ export const servicePages: ServicePage[] = [
     faqs: [
       {
         q: "Q1. My entity is in a free zone. Do I still pay Corporate Tax?",
-        a: "Probably yes, on some portion of income. QFZP assessment determines what qualifies and what does not."
+        a: "Probably yes, on some portion of income. The QFZP assessment determines what qualifies and what does not."
       },
       {
         q: "Q2. What happens if I miss the registration deadline?",
@@ -163,38 +156,39 @@ export const servicePages: ServicePage[] = [
     eyebrow: "UAE VAT · Registration · Returns · Refund · Reconsideration",
     title: "UAE VAT — when the FTA says no, we reopen the file.",
     intro:
-      "Bin Ghannam Accountancy, Tax and Audit recovered an AED 1.1 million VAT refund in Q1 2026 for a real-estate developer whose claim had been outstanding since 2018.",
+      "Bin Ghannam Accountancy, Tax and Audit recovered an AED 1.1 million VAT refund in Q1 2026 for a real-estate developer whose claim had been outstanding since 2018. We provide the full VAT service across the UAE.",
     cta: "Reopen my VAT refund",
     detailTitle: "A real engagement in detail",
     detail: [
-      "A real-estate developer in Dubai had filed a VAT refund claim in 2018. The claim was rejected and subsequent attempts to reopen the file had failed.",
-      "We reviewed the position against the 2018 VAT Executive Regulations, reconstructed supporting documentation, and secured the AED 1,113,420 refund from the Federal Tax Authority within Q1 2026."
+      "A real-estate developer in Dubai had filed a VAT refund claim in 2018. The claim was rejected. Three subsequent attempts to reopen the file with the FTA had failed.",
+      "We reviewed the position against the 2018 VAT Executive Regulations, reconstructed supporting documentation, and secured the AED 1,113,420 refund from the Federal Tax Authority within Q1 2026.",
+      "The work was technical, partner-led, and entirely documented. It is not unique. There are stalled or denied VAT refund claims sitting on the books of UAE entities that, with the right partner-led reopening, are recoverable."
     ],
     deliverables: [
       {
         label: "Registration",
         title: "VAT registration and de-registration",
-        body: "Registration where the entity exceeds the AED 375,000 mandatory threshold or elects voluntary registration."
+        body: "Registration where the entity exceeds the AED 375,000 mandatory threshold or elects voluntary registration. De-registration where the entity is winding down or dropping below threshold."
       },
       {
         label: "Returns",
         title: "VAT return filing.",
-        body: "Quarterly or monthly returns per FTA categorisation, with reconciliation and audit-ready workpapers."
+        body: "Quarterly or monthly returns per FTA categorisation. Reconciliation, supporting documentation, and audit-ready workpapers retained for the regulatory retention period."
       },
       {
         label: "Refund",
         title: "VAT refund claims and reconsideration",
-        body: "Refund preparation for stalled claims, including reconsideration of denied positions."
+        body: "Refund preparation for stalled claims, including reconsideration of denied positions. Engagement reference: AED 1.1M recovered Q1 2026."
       },
       {
         label: "Health check",
         title: "VAT health check",
-        body: "Independent review of an entity's VAT position, identifying exposure and unclaimed input tax."
+        body: "Independent review of an entity's VAT position, identifying both exposure and unclaimed input tax. Often the first step before a regulatory inquiry or a sale process."
       },
       {
         label: "Disclosure",
         title: "Voluntary disclosure and penalty waiver.",
-        body: "Where a return has been misstated, we prepare and submit the disclosure and manage FTA correspondence."
+        body: "Where a return has been misstated, we prepare and submit the disclosure, manage FTA correspondence, and represent through resolution."
       }
     ]
   },
@@ -203,23 +197,24 @@ export const servicePages: ServicePage[] = [
     eyebrow: "AML Compliance · Programmes · MLRO · Inspection Support",
     title: "AML compliance — AED 400,000 in penalties abated through programme remediation.",
     intro:
-      "Anti-money-laundering compliance is no longer a documentation exercise. We build, remediate, and represent AML programmes across the UAE for real estate, financial services, and DNFBP entities.",
+      "Anti-money-laundering compliance is no longer a documentation exercise. UAE regulators now actively inspect AML programmes and penalise where programmes fail to meet the regulator's standard.",
     cta: "Speak to an AML partner",
     detailTitle: "A real engagement in detail",
     detail: [
-      "A Dubai-licensed real-estate brokerage had been inspected by the regulator. The inspection found incomplete client KYC, missing screening protocols, and no formally appointed MLRO.",
-      "We rebuilt the programme and represented the brokerage through the penalty-waiver process. All AED 400,000 in penalties were abated."
+      "A Dubai-licensed real-estate brokerage had been inspected by the regulator. The inspection found multiple AML programme failures: incomplete client KYC, missing screening protocols, undocumented training, and no formally appointed MLRO.",
+      "We rebuilt the programme and represented the brokerage through the penalty-waiver process. All AED 400,000 in penalties were abated.",
+      "The programme is now operating to a standard the regulator confirmed at follow-up inspection. The work was completed inside a single engagement letter with a fixed fee."
     ],
     deliverables: [
       {
         label: "Programme build",
         title: "AML programme build and remediation",
-        body: "Full programme construction, including risk assessment, policies, procedures, screening tools, training programmes, and ongoing monitoring frameworks."
+        body: "Full programme construction, including risk assessment, policies and procedures, screening tools, training programmes, and ongoing monitoring frameworks."
       },
       {
         label: "MLRO",
         title: "Outsourced MLRO and Compliance Officer secondment",
-        body: "Qualified MLRO and Compliance Officer functions seconded into your entity, with appropriate licence registration where required."
+        body: "Qualified MLRO and Compliance Officer functions seconded into your entity, with appropriate licence registration where the regulator requires it."
       },
       {
         label: "Inspection",
@@ -238,7 +233,7 @@ export const servicePages: ServicePage[] = [
     eyebrow: "Accounting · Bookkeeping · Outsourced Finance · Payroll",
     title: "Bookkeeping, MIS, and outsourced finance — calibrated to the size of your business.",
     intro:
-      "For SMEs, family offices, and holding structures whose internal finance team is one or two people, we provide the outsourced equivalent of a full finance function.",
+      "For SMEs, family offices, and holding structures whose internal finance team is one or two people, we provide the outsourced equivalent of a full finance function: IFRS-compliant bookkeeping, monthly management reporting, payroll outsourcing, asset management, and outsourced financial controllership.",
     cta: "Speak to an accounting partner",
     deliverables: [
       {
@@ -249,17 +244,17 @@ export const servicePages: ServicePage[] = [
       {
         label: "MIS",
         title: "Management Information System (MIS) reporting",
-        body: "Monthly management reporting calibrated to the entity's decision needs, including P&L, cash-flow forecasting, and variance analysis."
+        body: "Monthly management reporting calibrated to the entity's decision needs. P&L by department, segment, or jurisdiction. Cash-flow forecasting. Variance analysis against budget."
       },
       {
         label: "Payroll",
         title: "Payroll outsourcing",
-        body: "Full payroll administration including WPS-compliant salary disbursement, gratuity tracking, leave management, and statutory deductions."
+        body: "Full payroll administration including WPS-compliant salary disbursement, end-of-service gratuity tracking, leave management, and statutory deductions."
       },
       {
         label: "Outsourced finance",
         title: "Outsourced finance function",
-        body: "Bookkeeping, MIS, payroll, audit liaison, and tax filing through a single outsourced engagement."
+        body: "For entities that need finance leadership without a full-time finance director: bookkeeping, MIS, payroll, audit liaison, and tax filing through a single outsourced engagement."
       },
       {
         label: "Asset management",
