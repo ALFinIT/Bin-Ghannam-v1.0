@@ -13,7 +13,8 @@ const navItems = [
   { href: "/about", label: "About" },
   { href: "/jurisdiction", label: "Jurisdiction" },
   { href: "/insights", label: "Insights" },
-  { href: "/career", label: "Career" }
+  { href: "/career", label: "Career" },
+  { href: "/contact", label: "Contact Us" }
 ];
 
 const serviceDropdownItems = [

@@ -56,6 +56,14 @@ export function ContactForm() {
 
   return (
     <form className="contact-form" onSubmit={submit}>
+      <input
+        type="text"
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }}
+      />
       <label>
         Full name
         <input name="name" required placeholder="Your Full Name" />
